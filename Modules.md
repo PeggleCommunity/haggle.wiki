@@ -8,6 +8,7 @@ There are 9 different modules:
 * [LogicMgr](https://github.com/PeggleCommunity/haggle/wiki/LogicMgr)
 * [PhysObj](https://github.com/PeggleCommunity/haggle/wiki/PhyObj)
 * [SoundMgr](https://github.com/PeggleCommunity/haggle/wiki/SoundMgr)
+
 All modules have the following function:
 ## setup()
 ## check_exists()
