@@ -1,6 +1,3 @@
-All modules have the following function:
-### setup()
-### check_exists()
 There are 9 different modules:
 * [Ball](https://github.com/PeggleCommunity/haggle/wiki/Ball)
 * [Board](https://github.com/PeggleCommunity/haggle/wiki/Board)
@@ -11,4 +8,8 @@ There are 9 different modules:
 * [LogicMgr](https://github.com/PeggleCommunity/haggle/wiki/LogicMgr)
 * [PhysObj](https://github.com/PeggleCommunity/haggle/wiki/PhyObj)
 * [SoundMgr](https://github.com/PeggleCommunity/haggle/wiki/SoundMgr)
+All modules have the following function:
+## setup()
+## check_exists()
+
 
