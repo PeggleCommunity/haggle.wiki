@@ -1,6 +1,5 @@
 [Home](https://github.com/PeggleCommunity/haggle/wiki)
 
-***
 [Modules](https://github.com/PeggleCommunity/haggle/wiki/Modules)
 * [Ball](https://github.com/PeggleCommunity/haggle/wiki/Ball)
 * [Board](https://github.com/PeggleCommunity/haggle/wiki/Board)
